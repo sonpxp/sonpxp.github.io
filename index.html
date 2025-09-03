@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Son - Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1a5877, #d4e8f1);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(6px);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #1a5877;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      color: #1a5877;
+      border-left: 5px solid #1a5877;
+      padding-left: 10px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+      gap: 20px;
+      text-align: center;
+      margin-top: 20px;
+    }
+    .skills img {
+      width: 50px;
+      height: 50px;
+    }
+    .card {
+      padding: 20px;
+      background: #f7f9fa;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .github-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: rgba(255,255,255,0.7);
+    }
+    a {
+      color: #1a5877;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>👋 Hi, I'm Son</h1>
+    <p>Web & Mobile Developer | Kotlin • Java • Python • NodeJS</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I'm a web and mobile developer passionate about building innovative and creative solutions.  
+      I enjoy working with <b>Java, Kotlin, Python, JavaScript, HTML/CSS, NodeJS</b> and more.
+    </p>
+    <ul>
+      <li>🔥 Interested in Web design, Android development, digital marketing</li>
+      <li>🌱 Learning: Web Fullstack, Android Native, Firebase, MySQL, MongoDB</li>
+      <li>🤝 Open to collaborate on open-source projects</li>
+      <li>🎶 Outside tech: Reading novels, painting, sketching, listening to music, and exploring nature</li>
+    </ul>
+    <p>📧 Reach me at: <a href="mailto:sonpxp@gmail.com">sonpxp@gmail.com</a></p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android"><p>Android</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin"><p>Kotlin</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"><p>Java</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"><p>Python</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"><p>JS</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"><p>HTML</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"><p>CSS</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="NodeJS"><p>NodeJS</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase"><p>Firebase</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"><p>MySQL</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"><p>MongoDB</p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"><p>Git</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>GitHub Analytics 📊</h2>
+    <div class="github-stats">
+      <div class="card">
+        <h3>Son's GitHub Stats</h3>
+        <p>⭐ Total Stars: 72</p>
+        <p>📌 Commits: 138</p>
+        <p>✅ PRs: 4</p>
+        <p>🐛 Issues: 2</p>
+        <p>📅 Contributed (last year): 0</p>
+      </div>
+      <div class="card">
+        <h3>Most Used Languages</h3>
+        <p>Java: 48.48%</p>
+        <p>Kotlin: 29.08%</p>
+        <p>Python: 15.23%</p>
+        <p>JS: 4.33%</p>
+        <p>Others: ~3%</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ by Son | © 2025</p>
+  </footer>
+</body>
+</html>
